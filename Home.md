@@ -15,7 +15,7 @@ If everything goes fine, then you'll be able to see page with book list and when
 * React: it just render your view, doesn't know about data
 * Redux: In this example, it just read and play with data
 * Container: it's bridge between Ract and Redux, container glue the view and data by mapping properties and state.
-* Action: do something to set/update your application state, application state is not the component state.
+* Action: do something to set/update your component state, application state is not the component state.
 
 ### Breif on the flow of an application:
 1.  let's look at app.js in a component i.e react component. It's ask is just to render Book and BookDetail component.
@@ -27,3 +27,5 @@ If everything goes fine, then you'll be able to see page with book list and when
 
 3. Container Component: state of the component is derived from reducer, container map the state and dispatch the action.
 * book-list.js: mapStateToProps is defined to map property of book and it is set to state.book. state.book is declared in reducer/index.js. So its gluing state from reducer to view. 
+
+** may need to correct on this wiki, will do this again **
