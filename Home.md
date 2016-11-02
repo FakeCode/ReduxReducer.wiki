@@ -11,9 +11,16 @@ once it successfully installed all, then you are good to run the application by 
 D:\LearnFun\ReduxSimpleStarter> **npm start** // if you check in package.json file, I've define script to start webpack-dev-server
 
 If everything goes fine, then you'll be able to see page with book list and when you click on book, detail will be displayed.
+Higher View
+React: it just render your view, doesn't know about data
+Redux: In this example, it just read and play with data
+Container: it's bridge between Ract and Redux, container glue the view and data by mapping properties and state.
+Action: do something to set/update your application state, application state is not the component state.
 
-React: it just render your view
-Redux: it will 
-Action: do somthing to update your application state, application state is not the component state.
-
+Breif on the flow of an application:
+1) let's look at app.js in a component i.e react component. It's ask is just to render Book and BookDetail component.
+2) Now, before we jump it in Book component, lets look on the action and reducer.
+        i) actions/index.js: this is like a command which initiate from booklist to select active book. since, it is an action, it has to return, @generally {type, payload}: type is some how similar to command and payload is data. In this example, we have only one action i.e get book detail when user click on particular books from book list. so, I've define type =BOOK_SELECTED and payload = selected book. As I mentioned this action is trigger from BookList Component, check on it. onClick={()=>this.props.selectBook(book)} 
+     a)reducer-books.js: this only reads/retrieves book with title i.e Book{title:"title description"}
+     b)reducer-active-book.js: this will return state or data for BookDetails or ActiveBook Component.
 
