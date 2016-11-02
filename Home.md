@@ -3,7 +3,7 @@ Welcome to the ReduxReducer wiki!
 # Simple project to start Redux in React project
 * This sample is very simple to understand relations between Redux-React-Action.
 
-### once you download this project then follow below to setup your environment:
+### once you downloaded this project then follow below to setup your environment:
 * just go to command and go to the project directory, mine is D:\LearnFun\ReduxSimpleStarter
 * D:\LearnFun\ReduxSimpleStarter> **npm install** //this will install all required dependencies defined in package.json file
 
