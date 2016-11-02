@@ -23,4 +23,7 @@ Breif on the flow of an application:
         i) actions/index.js: this is like a command which initiate from booklist to select active book. since, it is an action, it has to return, @generally {type, payload}: type is some how similar to command and payload is data. In this example, we have only one action i.e get book detail when user click on particular books from book list. so, I've define type =BOOK_SELECTED and payload = selected book. As I mentioned this action is trigger from BookList Component, check on it. onClick={()=>this.props.selectBook(book)} 
      a)reducer-books.js: this only reads/retrieves book with title i.e Book{title:"title description"}
      b)reducer-active-book.js: this will return state or data for BookDetails or ActiveBook Component.
+     c)reducer/index.js: this present combineReducers which set application state, here book and activeBook is the application state.
 
+3)Container Component: state of the component is derived from reducer, container map the state and dispatch the action.
+book-list.js: mapStateToProps is defined to map property of book and it is set to state.book. state.book is declared in reducer/index.js. So its gluing state from reducer to view. 
