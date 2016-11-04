@@ -13,9 +13,12 @@ Welcome to the ReduxReducer wiki!
 If everything goes fine, then you'll be able to see page with book list and when you click on book, detail will be displayed.
 ## Higher View
 * React: it just render your view, doesn't know about data
-* Redux: In this example, it just read and play with data
+* Action: do something like comand;return action type and data then trigger to all reducer, application state is not the component state.
+* Middleware: it comes between Action and Reducer. Before it reach-out to reducer, sometime we may need to manipulate data like logging or api call etc. then once it is done, it will re-initiate the action.
+* Reducer: accept the trigger action by its type and may read or manipulate data and update the application state. Then usually, application state read from container.
 * Container: it's bridge between Ract and Redux, container glue the view and data by mapping properties and state.
-* Action: do something to set/update your component state, application state is not the component state.
+
+
 
 ### Breif on the flow of an application:
 1.  let's look at app.js in a component i.e react component. It's ask is just to render Book and BookDetail component.
