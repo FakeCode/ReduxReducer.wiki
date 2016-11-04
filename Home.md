@@ -31,4 +31,4 @@ If everything goes fine, then you'll be able to see page with book list and when
 3. Container Component: state of the component is derived from reducer, container map the state and dispatch the action.
 * book-list.js: mapStateToProps is defined to map property of book and it is set to state.book. state.book is declared in reducer/index.js. So its gluing state from reducer to view. 
 
-** may need to correct on this wiki, will do this again **
+** leave your comment or suggestion for this **
